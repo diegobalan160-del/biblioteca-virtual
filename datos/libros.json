@@ -1,0 +1,54 @@
+[
+    {
+        "titulo": "Álgebra básica",
+        "autor": "Autor de ejemplo",
+        "categoria": "Matemáticas",
+        "portada": "recursos/portadas/algebra.jpg",
+        "archivo": "recursos/libros/algebra-basica.pdf",
+        "archivos": [
+        {
+            "tipo": "PDF",
+            "ruta": "recursos/libros/algebra-basica.pdf"
+            },
+    {
+        "tipo": "DOCX",
+        "ruta": "recursos/libros/algebra-basica.docx"
+    },
+    {
+        "tipo": "PPTX",
+        "ruta": "recursos/libros/algebra-basica.pptx"
+
+        }
+    ]
+    },
+    {
+        "titulo": "Introducción a la informática",
+        "autor": "Autor de ejemplo",
+        "categoria": "Informática",
+        "portada": "recursos/portadas/informatica.jpg",
+        "archivos": [
+            {
+                "tipo": "PDF",
+                "ruta": "recursos/libros/introduccion-informatica.pdf"
+            }
+        ]
+    },
+    {
+        "titulo": "El mundo de la lectura",
+        "autor": "Autor de ejemplo",
+        "categoria": "Literatura",
+        "portada": "recursos/portadas/literatura.jpg",
+        "archivos": [
+            {
+                "tipo": "PDF",
+                "ruta": "recursos/libros/el-mundo-de-la-lectura.pdf"
+            }
+        ]  
+    },
+    {
+        "titulo": "Ciencia para todos",
+        "autor": "Autor de ejemplo",
+        "categoria": "Ciencias",
+        "portada": "recursos/portadas/CienciasParaTodos.jpg"
+    }
+]

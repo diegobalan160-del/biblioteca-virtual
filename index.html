@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Virtual Escolar</title>
+
+    <link rel="stylesheet" href="./index_files/estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado original -->
+    <header>
+        <h1>El Rincón del Saber</h1>
+        <p>Biblioteca Virtual Escolar</p>
+    </header>
+
+    <main>
+
+        <!-- Bienvenida original -->
+        <section>
+            <h2>Bienvenidos</h2>
+            <p>
+                Un espacio para aprender, leer y descubrir
+                nuevos conocimientos.
+            </p>
+        </section>
+
+        <!-- Categorías originales -->
+        <section>
+            <h2>Nuestras categorías</h2>
+            <ul>
+                <li>Matemáticas</li>
+                <li>Informática</li>
+                <li>Literatura</li>
+            </ul>
+        </section>
+
+        <!-- Presentación principal original -->
+        <section class="bienvenida">
+            <div class="contenido-bienvenida">
+
+                <p class="subtitulo-bienvenida">
+                    BIBLIOTECA ESCOLAR
+                </p>
+
+                <h1>
+                    Un mundo de conocimiento a tu alcance
+                </h1>
+
+                <p>
+                    Explora nuestra colección de libros y materiales
+                    educativos. Aprende, consulta y descubre nuevos
+                    conocimientos.
+                </p>
+
+                <a href="http://127.0.0.1:5500/index.html#catalogo" class="boton-explorar">
+                    Explorar catálogo
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Catálogo -->
+        <section id="catalogo">
+
+            <h2>Catálogo de libros</h2>
+
+            <label for="buscador">
+                Buscar por título, autor o categoría:
+            </label>
+
+            <input type="search" id="buscador" placeholder="Ej. Álgebra, Matemáticas...">
+
+            <!-- Categorías dinámicas -->
+            <div id="menu-categorias" class="menu-categorias"><button type="button" class="boton-categoria activa">Todos</button><button type="button" class="boton-categoria">Matemáticas</button><button type="button" class="boton-categoria">Informática</button><button type="button" class="boton-categoria">Literatura</button><button type="button" class="boton-categoria">Ciencias</button></div>
+
+            <!-- Portadas de los libros -->
+            <div class="contenedor-libros" id="contenedor-libros"><article class="tarjeta-libro"><img class="imagen-portada" src="./index_files/algebra.jpg" alt="Portada de Álgebra básica"><div class="informacion-libro"><h3>Álgebra básica</h3><p>Autor: Autor de ejemplo</p><p>Categoría: Matemáticas</p></div><button type="button" class="boton-libro">Leer PDF</button><a href="http://127.0.0.1:5500/recursos/libros/algebra-basica.pdf" download="" class="boton-libro">Descargar PDF</a><button type="button" class="boton-libro">Leer DOCX</button><a href="http://127.0.0.1:5500/recursos/libros/algebra-basica.docx" download="" class="boton-libro">Descargar DOCX</a><button type="button" class="boton-libro">Leer PPTX</button><a href="http://127.0.0.1:5500/recursos/libros/algebra-basica.pptx" download="" class="boton-libro">Descargar PPTX</a></article><article class="tarjeta-libro"><img class="imagen-portada" src="./index_files/informatica.jpg" alt="Portada de Introducción a la informática"><div class="informacion-libro"><h3>Introducción a la informática</h3><p>Autor: Autor de ejemplo</p><p>Categoría: Informática</p></div><button type="button" class="boton-libro">Leer PDF</button><a href="http://127.0.0.1:5500/recursos/libros/introduccion-informatica.pdf" download="" class="boton-libro">Descargar PDF</a></article><article class="tarjeta-libro"><img class="imagen-portada" src="./index_files/literatura.jpg" alt="Portada de El mundo de la lectura"><div class="informacion-libro"><h3>El mundo de la lectura</h3><p>Autor: Autor de ejemplo</p><p>Categoría: Literatura</p></div><button type="button" class="boton-libro">Leer PDF</button><a href="http://127.0.0.1:5500/recursos/libros/el-mundo-de-la-lectura.pdf" download="" class="boton-libro">Descargar PDF</a></article><article class="tarjeta-libro"><img class="imagen-portada" src="./index_files/CienciasParaTodos.jpg" alt="Portada de Ciencia para todos"><div class="informacion-libro"><h3>Ciencia para todos</h3><p>Autor: Autor de ejemplo</p><p>Categoría: Ciencias</p></div></article></div>
+
+            <p id="mensaje-resultados" aria-live="polite">Libros encontrados: 4</p>
+
+        </section>
+
+        <!-- Lector de libros -->
+        <section id="lector-libro" hidden="">
+
+            <h2 id="titulo-lector">Lectura del libro</h2>
+
+            <button type="button" id="cerrar-lector">
+                Volver al catálogo
+            </button>
+
+            <iframe id="visor-pdf" title="Lector de PDF" width="100%" height="650" style="border: none;" src="./index_files/saved_resource.html">
+            </iframe>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página original -->
+    <footer class="pie-pagina">
+
+        <div class="contenido-footer">
+            <div class="footer-info">
+                <h3>📚 Biblioteca Escolar</h3>
+                <p>
+                    Un espacio digital para aprender,
+                    consultar y compartir conocimientos.
+                </p>
+            </div>
+
+            <div class="footer-creditos">
+                <h4>Proyecto educativo</h4>
+                <p>
+                    Desarrollado por la comunidad escolar.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>
+                © 2026 Biblioteca Escolar.
+                Todos los derechos reservados.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="./index_files/catalogo.js.descarga"></script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
